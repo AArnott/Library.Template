@@ -59,7 +59,7 @@ extends:
               exit $LASTEXITCODE
             }
 
-            git fetch https://github.com/aarnott/Library.Template $LibTemplateBranch
+            git fetch https://devdiv@dev.azure.com/devdiv/DevDiv/_git/Library.Template $LibTemplateBranch
             if ($LASTEXITCODE -ne 0) {
               exit $LASTEXITCODE
             }
@@ -80,7 +80,7 @@ extends:
               sourceRefName = "refs/heads/$UpdateBranchName";
               targetRefName = "refs/heads/main";
               title = 'Merge latest Library.Template';
-              description = "This merges the latest features and fixes from [Library.Template's $LibTemplateBranch branch](https://github.com/AArnott/Library.Template/tree/$LibTemplateBranch).";
+              description = "This merges the latest features and fixes from [Library.Template's $LibTemplateBranch branch](https://dev.azure.com/devdiv/DevDiv/_git/Library.Template?version=GB$LibTemplateBranch).";
             }
             $request = ConvertTo-Json $rawRequest
 

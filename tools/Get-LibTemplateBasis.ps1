@@ -21,6 +21,6 @@ foreach ($entry in $branchMarkers) {
 }
 
 if ($ErrorIfNotRelated) {
-    Write-Error "Library.Template has not been previously merged with this repo. Please review https://github.com/AArnott/Library.Template/tree/main?tab=readme-ov-file#readme for instructions."
+    Write-Error "Library.Template has not been previously merged with this repo. Please review https://dev.azure.com/devdiv/DevDiv/_git/Library.Template?version=GBmicrobuild&path=/README.md&_a=preview for instructions."
     exit 1
 }
