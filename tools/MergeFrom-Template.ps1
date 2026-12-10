@@ -49,7 +49,7 @@ else {
     }
 }
 
-$LibTemplateUrl = 'https://github.com/aarnott/Library.Template'
+$LibTemplateUrl = 'https://devdiv@dev.azure.com/devdiv/DevDiv/_git/Library.Template'
 Spawn-Tool 'git' ('fetch', $LibTemplateUrl, $remoteBranch)
 $SourceCommit = Spawn-Tool 'git' ('rev-parse', 'FETCH_HEAD')
 $BaseBranch = Spawn-Tool 'git' ('branch', '--show-current')

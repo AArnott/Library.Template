@@ -30,7 +30,7 @@ jobs:
           exit $LASTEXITCODE
         }
 
-        git fetch https://github.com/aarnott/Library.Template $LibTemplateBranch
+        git fetch https://devdiv@dev.azure.com/devdiv/DevDiv/_git/Library.Template $LibTemplateBranch
         if ($LASTEXITCODE -ne 0) {
           exit $LASTEXITCODE
         }
@@ -75,7 +75,7 @@ jobs:
         }
 
         $prTitle = "Merge latest Library.Template"
-        $prBody = "This merges the latest features and fixes from [Library.Template's  branch](https://github.com/AArnott/Library.Template/tree/).
+        $prBody = "This merges the latest features and fixes from [Library.Template](https://dev.azure.com/devdiv/DevDiv/_git/Library.Template).
 
         ⚠️ Do **not** squash this pull request when completing it. You must *merge* it.
 
